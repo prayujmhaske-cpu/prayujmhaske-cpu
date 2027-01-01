@@ -1,32 +1,44 @@
-# Hi, I'm Prayuj 👋
+# Prayuj Mhaske
 
-I build mobile apps and AI automations for real businesses.
-BSc Computer Science (AI & ML) student at Nagindas Khandwala College, Mumbai, and freelance developer.
+I build mobile apps and AI automations for clinics, schools and small businesses.
+Freelance developer and BSc Computer Science (AI & ML) student at Nagindas Khandwala College, Mumbai.
 
-**Portfolio:** https://prayujmhaske-cpu.github.io · **Open to freelance work:** prayujmhaske@gmail.com
+**[Portfolio](https://prayujmhaske-cpu.github.io)** · **[LinkedIn](https://www.linkedin.com/in/prayuj-mhaske-291b58397)** · **[prayujmhaske@gmail.com](mailto:prayujmhaske@gmail.com)** · Available for freelance work
 
-### 🚀 In production
+## Client work
 
-**Surgery Scheduler** — used every day by a surgical hospital team in Pune (surgeon + assistant doctors, on Android and iPhone).
-- Surgery calendar with automatic post-op follow-ups and an 8 PM reminder the day before
-- Multi-hospital support and one-tap rescheduling that moves every follow-up with it
-- English, Marathi and Hindi · private login per staff member · weekly automated database backups
-- React Native · Expo · Supabase (Mumbai region) · n8n · **[Try the live demo →](https://prayujmhaske-cpu.github.io/surgery-demo/)**
+### Surgery Scheduler
+A surgery calendar used by a surgical team on Android and iPhone.
 
-### What else I've built
+- Creates post-op follow-ups automatically and sends a reminder at 8 PM the day before
+- Supports multiple hospitals, and moves every follow-up when a surgery is rescheduled
+- Works in English, Marathi and Hindi, with a private login for each staff member
+- Backs up the database automatically every week
 
-| Project | What it does | Stack |
+React Native, Expo, Supabase, n8n · **[Live demo](https://prayujmhaske-cpu.github.io/surgery-demo/)**
+
+### Hospital Diet App
+Built for a hospital pantry. Manages patient meals from the doctor's diet order to the kitchen and the accounts desk.
+
+- Separate views for admin, doctors, nurses, canteen and accounts
+- Room-wise patient list with diet orders and meal tracking
+- Meal costs and export for billing
+
+React, TypeScript, Supabase · **[Live demo](https://prayujmhaske-cpu.github.io/pathya-demo/)**
+
+## Other projects
+
+| Project | What it does | Built with |
 |---|---|---|
-| [Gurukul – Music School](https://github.com/prayujmhaske-cpu/gurukul-music-school) | Guru and student views: fees, classes, QR attendance, events, in 3 languages | React Native, Expo, Supabase |
-| [AI Agent Team](https://github.com/prayujmhaske-cpu/ai-agent-team) | n8n agents on local AI that find leads, sort email, plan content and manage YouTube | n8n, Ollama |
-| CuraAI | Health and fitness app for iPhone. Finalist at NK-DAC Hackathon 1.0 | SwiftUI, Flask, Ollama |
-| Jarvis & Friday | Mac voice assistants with wake word, speech, vision, gestures and smart home | Python, OpenCV |
+| [Gurukul – Music School](https://github.com/prayujmhaske-cpu/gurukul-music-school) | Fees, classes, QR attendance and events, with teacher and student views in 3 languages · [Live demo](https://prayujmhaske-cpu.github.io/gurukul-demo/) | React Native, Expo, Supabase |
+| [AI Agent Team](https://github.com/prayujmhaske-cpu/ai-agent-team) | n8n agents on local AI that find leads, sort email, plan content and support YouTube | n8n, Ollama |
+| CuraAI | Health and fitness app for iPhone. Finalist, NK-DAC Hackathon 1.0 | SwiftUI, Flask, Ollama |
+| Jarvis & Friday | Mac voice assistants with wake word, speech, vision, gestures and smart home control | Python, OpenCV |
 
-### Tools I use
+All live demos use made-up data.
 
-React Native · Expo · TypeScript · Swift/SwiftUI · Python · Flask · Supabase · PostgreSQL · n8n · Ollama · OpenCV · EAS · Netlify
+## Skills
 
-### Work with me
-
-I build custom apps and automations for clinics, hospitals, schools and small businesses — from idea to an app your team uses every day.
-📧 prayujmhaske@gmail.com
+**Apps:** React Native, Expo, TypeScript, React, Swift/SwiftUI  
+**Backend:** Supabase, PostgreSQL, Python, Flask  
+**AI and automation:** n8n, Ollama, OpenCV
